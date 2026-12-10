@@ -1,19 +1,21 @@
-# EXEMPLE À REMPLACER par ta vraie watchlist (un ticker Yahoo Finance par ligne)
-# Actions françaises : suffixe .PA (ex. SAN.PA) | US : sans suffixe | Allemagne : .DE
-# Médecine
-LLY
-JNJ
-UNH
-ISRG
-MDT
-NVO
-SAN.PA
-# Énergie
-XOM
-CVX
-TTE.PA
-# Cuivre / lithium
-FCX
-SCCO
+^DJI      # US30
+ETH-USD
+NUE
+1211.HK   # BYD
+IONQ
+MMYT
+PLTR
 ALB
-SQM
+1810.HK   # Xiaomi
+ERO
+SAP.DE
+NEAR-USD
+SGML
+SOL-USD
+QBTS
+LAES
+ONON
+AIR.PA
+TME
+TSLA
+IBM
